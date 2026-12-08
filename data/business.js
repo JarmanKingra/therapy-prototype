@@ -2998,6 +2998,35 @@ export const businesses = {
   },
 },
 
+"may-hill-psy": {
+  slug: "may-hill-psy",
+
+  brand: {
+    name: "Mae Hill",
+    shortName: "Mae Hill",
+    tagline:
+      "A safe, welcoming and non-judgmental space to explore your feelings, understand yourself and work towards positive change.",
+  },
+
+  contact: {
+    phone: "(256) 880-3500",
+    email: "mae@gmail.com",
+    city: "11743 County Line Road",
+    address: "United States",
+    bookingUrl: "#contact",
+  },
+
+  therapist: {
+    name: "Mae Hill",
+    title: "Therapist & Counsellor",
+    image: "https://images.squarespace-cdn.com/content/v1/6a4c54f551f3ae01d81cfc08/2f65bce5-f9f6-4c47-9143-6cd6e40024f4/headshot+.jpg?format=2500w",
+    cta: {
+      text: "Learn more about Mae",
+      href: "https://www.maehillpsych.com/",
+    },
+  },
+},
+
 // "sherwin-psychological": {
 //   slug: "sherwin-psychological",
 
