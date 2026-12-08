@@ -3027,33 +3027,33 @@ export const businesses = {
   },
 },
 
-// "sherwin-psychological": {
-//   slug: "sherwin-psychological",
+"rainbow-garden": {
+  slug: "rainbow-garden",
 
-//   brand: {
-//     name: "Sherwin Psychological",
-//     shortName: "Sherwin Psychological",
-//     tagline:
-//       "A safe, welcoming and non-judgmental space to explore your feelings, understand yourself and work towards positive change.",
-//   },
+  brand: {
+    name: "Rainbow Garden",
+    shortName: "Rainbow Garden",
+    tagline:
+      "A safe, welcoming and non-judgmental space to explore your feelings, understand yourself and work towards positive change.",
+  },
 
-//   contact: {
-//     phone: "07469 211 573",
-//     email: "gemma@gmail.com",
-//     city: "Stone, Staffordshire, ST15.",
-//     address: "United Kingdom",
-//     bookingUrl: "#contact",
-//   },
+  contact: {
+    phone: "+1 985-247-9741",
+    email: "mann@gmail.com",
+    city: "Hammond, LA 70403.",
+    address: "United States",
+    bookingUrl: "#contact",
+  },
 
-//   therapist: {
-//     name: "Gemma Bradbury",
-//     title: "Therapist & Counsellor",
-//     image: "https://scontent.fixc1-3.fna.fbcdn.net/v/t39.30808-6/601995029_1449307180537688_4990470209586725989_n.jpg?stp=dst-jpg_tt6&cstp=mx1170x1557&ctp=p526x296&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vUY3FmGekpUQ7kNvwEIMere&_nc_oc=AdqyKAy8dNPn-vROqjrHkkz2EQzaKhGf1KpjtOkkVU_RbJ0nNeqi4W5eBZpdNCrw4DU&_nc_zt=23&_nc_ht=scontent.fixc1-3.fna&_nc_gid=qjx_bOb9w-MCC9kHzLCWuA&_nc_ss=7b2a8&oh=00_AQT_yFcJ0agEohYAhM3mDaf23DEp_-HeQx4Wb9xlaxXu2w&oe=6B09ACB7",
-//     cta: {
-//       text: "Learn more about Gemma",
-//       href: "https://www.counselling-directory.org.uk/counsellors/gemma-bradbury",
-//     },
-//   },
-// },
+  therapist: {
+    name: "Melanie Mann",
+    title: "Therapist & Counsellor",
+    image: "https://photos.psychologytoday.com/6d7796bd-ad55-4c2b-9e5e-cb473ef2003d/1/320x400.jpeg",
+    cta: {
+      text: "Learn more about Melanie",
+      href: "https://www.psychologytoday.com/us/therapists/melanie-f-mann-hammond-la/1359018",
+    },
+  },
+},
 
 };
